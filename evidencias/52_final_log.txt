@@ -1,3 +1,4 @@
+6e7a546 docs: add security audit report with evidence, screenshots and final checks
 6042e8d fix(ai): read the payment key from the environment and fail when missing
 a45a7ff fix(ai): escape review comments instead of marking them safe
 95e6a97 fix(ai): return foreign orders as not found for non-owners
