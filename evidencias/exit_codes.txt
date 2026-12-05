@@ -1,0 +1,15 @@
+05_team_gate_after_catalog.json: exit_code=1 verdict=rechazar
+08_team_gate_after_orders_post.json: exit_code=1 verdict=rechazar
+10_team_gate_after_orders_detail.json: exit_code=1 verdict=rechazar
+12_team_gate_after_reviews.json: exit_code=1 verdict=rechazar
+15_team_gate_final.json: exit_code=0 verdict=aceptar
+19_ai_gate_initial.json: exit_code=1 verdict=rechazar
+20_ai_gate_after_permission.json: exit_code=1 verdict=rechazar
+21_ai_gate_after_search.json: exit_code=1 verdict=rechazar
+22_ai_gate_after_price.json: exit_code=1 verdict=rechazar
+23_ai_gate_after_idor.json: exit_code=1 verdict=rechazar
+24_ai_gate_after_xss.json: exit_code=1 verdict=rechazar
+26_ai_gate_final.json: exit_code=0 verdict=aceptar
+30_ai_gate_final_verified.json: exit_code=0 verdict=aceptar
+32_experiment_gate_before.json: exit_code=0 verdict=aceptar
+33_experiment_gate_after.json: exit_code=0 verdict=aceptar

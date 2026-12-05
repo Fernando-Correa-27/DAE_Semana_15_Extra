@@ -1,0 +1,13 @@
+6042e8d fix(ai): read the payment key from the environment and fail when missing
+a45a7ff fix(ai): escape review comments instead of marking them safe
+95e6a97 fix(ai): return foreign orders as not found for non-owners
+654a771 fix(ai): compute order prices and totals on the server
+cb2f784 fix(ai): replace string-built SQL with an ORM search query
+bfc2631 fix(ai): require staff for product writes while keeping catalog reads public
+c4d422c test: record baseline failures and findings of the AI implementation
+8737eb2 feat: read payment key from environment and add production HTTPS settings
+f6a0dfa feat: render product reviews with Django autoescaping
+da627a3 feat: restrict order detail to its owner and return 404 for foreign orders
+659611e feat: compute order prices and totals on the server with atomic writes
+427c73e chore: record initial baseline and implement catalog permissions and ORM search
+a3a8ad7 Extra S15: auditoría de seguridad de la tienda con IA (agente bajo AGENTS.md y compuerta manage.py gate)

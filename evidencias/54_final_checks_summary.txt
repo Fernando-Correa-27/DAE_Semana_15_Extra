@@ -1,0 +1,16 @@
+Compuerta: código de team
+  pruebas     pasan  47   fallan   0
+  auditor     0 hallazgo(s), 0 de severidad ALTA
+  veredicto   ACEPTAR (código de salida 0)
+
+Compuerta: código de ai
+  pruebas     pasan  47   fallan   0
+  auditor     0 hallazgo(s), 0 de severidad ALTA
+  veredicto   ACEPTAR (código de salida 0)
+
+Auditoría de la tienda — código de: ai
+
+0 hallazgo(s), 0 de severidad ALTA.
+
+.gitignore:5:.env	.env
+.gitignore:5:.env	sandbox/.env

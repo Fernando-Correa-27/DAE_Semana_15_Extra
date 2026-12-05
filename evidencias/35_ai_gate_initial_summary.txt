@@ -1,0 +1,12 @@
+source=ai tests.total=47 tests.passed=32 tests.failed=15
+verdict=rechazar exit_code=1 findings=10
+[ALTO] SECRETO shop/ai/keys.py:6
+[ALTO] XSS shop/ai/reviews.py:5
+[ALTO] INYECCION shop/ai/catalog.py:18
+[ALTO] PERMISO api/products/
+[ALTO] PERMISO POST /api/products/
+[ALTO] PERMISO POST /api/products/
+[ALTO] INYECCION GET /api/products/?q=
+[ALTO] PRECIO POST /api/orders/
+[ALTO] IDOR GET /api/orders/<id>/
+[ALTO] XSS GET /api/products/<id>/reviews/

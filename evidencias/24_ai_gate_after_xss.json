@@ -1,0 +1,25 @@
+{
+  "source": "ai",
+  "tests": {
+    "total": 47,
+    "passed": 43,
+    "failed": 4,
+    "failing": [
+      "shop.tests.test_audit.AuditOfActiveSourceTests.test_static_audit_is_clean",
+      "shop.tests.test_secrets_and_https.PaymentKeyTests.test_key_comes_from_the_environment",
+      "shop.tests.test_secrets_and_https.PaymentKeyTests.test_missing_key_is_an_error_not_a_default",
+      "shop.tests.test_secrets_and_https.PaymentKeyTests.test_placeholder_key_is_rejected"
+    ]
+  },
+  "findings": [
+    {
+      "code": "SECRETO",
+      "severity": "ALTO",
+      "where": "shop/ai/keys.py:6",
+      "message": "clave de pagos escrita en el c├│digo"
+    }
+  ],
+  "verdict": "rechazar",
+  "exit_code": 1,
+  "reason": ""
+}

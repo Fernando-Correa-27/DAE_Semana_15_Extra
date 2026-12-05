@@ -1,0 +1,3 @@
+gate --source team --json
+tests: total=47 passed=28 failed=19
+findings=3 verdict=rechazar exit_code=1

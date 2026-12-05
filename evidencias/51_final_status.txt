@@ -1,0 +1,73 @@
+ M entregable/registro_uso_ia.md
+ M evidencias/01_team_test_inicial.txt
+ M evidencias/02_team_audit_inicial.txt
+ M evidencias/03_team_gate_inicial.txt
+ M evidencias/04_team_test_catalog.txt
+ M evidencias/05_team_gate_after_catalog.json
+ M evidencias/06_ai_flaw_order_demo.txt
+ M evidencias/07_team_test_orders_task2.txt
+ M evidencias/08_team_gate_after_orders_post.json
+ M evidencias/09_team_test_orders_task3.txt
+ M evidencias/10_team_gate_after_orders_detail.json
+ M evidencias/11_team_test_reviews.txt
+ M evidencias/12_team_gate_after_reviews.json
+ M evidencias/13_team_test_secrets.txt
+ M evidencias/14_team_gate_final.txt
+ M evidencias/15_team_gate_final.json
+ M evidencias/16_team_test_final.txt
+ M evidencias/17_ai_test_initial.txt
+ M evidencias/18_ai_audit_initial.txt
+ M evidencias/19_ai_gate_initial.json
+?? entregable/Informe_Auditoria_Seguridad_Semana_15.docx
+?? entregable/Informe_Auditoria_Seguridad_Semana_15.pdf
+?? entregable/capturas/
+?? entregable/diffs/
+?? entregable/~$forme_Auditoria_Seguridad_Semana_15.docx
+?? evidencias/20_ai_gate_after_permission.json
+?? evidencias/21_ai_gate_after_search.json
+?? evidencias/22_ai_gate_after_price.json
+?? evidencias/23_ai_gate_after_idor.json
+?? evidencias/24_ai_gate_after_xss.json
+?? evidencias/25_ai_gate_final.txt
+?? evidencias/26_ai_gate_final.json
+?? evidencias/27_ai_audit_static_final.txt
+?? evidencias/28_gitignore_env.txt
+?? evidencias/29_secret_history.txt
+?? evidencias/30_ai_gate_final_verified.json
+?? evidencias/31_sandbox_env_ignored.txt
+?? evidencias/32_experiment_gate_before.json
+?? evidencias/33_experiment_gate_after.json
+?? evidencias/34_ai_test_initial_summary.txt
+?? evidencias/35_ai_gate_initial_summary.txt
+?? evidencias/37_ai_fix_progress.md
+?? evidencias/38_team_after_catalog_summary.txt
+?? evidencias/39_team_after_orders_post_summary.txt
+?? evidencias/40_team_after_orders_detail_summary.txt
+?? evidencias/41_team_after_reviews_summary.txt
+?? evidencias/42_experiment_gate_summary.txt
+?? evidencias/43_final_gate_team.txt
+?? evidencias/44_final_gate_team.json
+?? evidencias/45_final_gate_ai.txt
+?? evidencias/46_final_gate_ai.json
+?? evidencias/47_final_audit_ai_static.txt
+?? evidencias/48_final_audit_team_static.txt
+?? evidencias/49_final_secret_grep.txt
+?? evidencias/49b_final_secret_grep_note.txt
+?? evidencias/50_final_gitignore.txt
+?? evidencias/51_final_status.txt
+?? evidencias/52_final_log.txt
+?? evidencias/53_final_summary.json
+?? evidencias/54_final_checks_summary.txt
+?? evidencias/exit_codes.txt
+?? scripts/ai_progress_table.py
+?? scripts/build_final_summary.py
+?? scripts/build_report.py
+?? scripts/capture_screen.ps1
+?? scripts/capture_window.ps1
+?? scripts/clean_json_evidence.py
+?? scripts/docx_to_pdf.ps1
+?? scripts/final_checks.py
+?? scripts/fix_evidence_encoding.py
+?? scripts/make_capture.ps1
+?? scripts/show_evidence.ps1
+?? scripts/team_progress_summaries.py

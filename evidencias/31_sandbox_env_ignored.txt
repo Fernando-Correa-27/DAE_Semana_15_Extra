@@ -1,0 +1,2 @@
+.gitignore:5:.env	"sandbox\\.env"
+EXIT_CODE=0

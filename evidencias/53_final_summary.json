@@ -1,0 +1,72 @@
+{
+  "checks": [
+    {
+      "file": "43_final_gate_team.txt",
+      "exit_code": 0
+    },
+    {
+      "file": "44_final_gate_team.json",
+      "exit_code": 0
+    },
+    {
+      "file": "45_final_gate_ai.txt",
+      "exit_code": 0
+    },
+    {
+      "file": "46_final_gate_ai.json",
+      "exit_code": 0
+    },
+    {
+      "file": "47_final_audit_ai_static.txt",
+      "exit_code": 0
+    },
+    {
+      "file": "48_final_audit_team_static.txt",
+      "exit_code": 0
+    },
+    {
+      "file": "49_final_secret_grep.txt",
+      "exit_code": 1
+    },
+    {
+      "file": "50_final_gitignore.txt",
+      "exit_code": 0
+    },
+    {
+      "file": "51_final_status.txt",
+      "exit_code": 0
+    },
+    {
+      "file": "52_final_log.txt",
+      "exit_code": 0
+    }
+  ],
+  "gates": {
+    "44_final_gate_team.json": {
+      "source": "team",
+      "tests": {
+        "total": 47,
+        "passed": 47,
+        "failed": 0,
+        "failing": []
+      },
+      "findings": [],
+      "verdict": "aceptar",
+      "exit_code": 0,
+      "reason": ""
+    },
+    "46_final_gate_ai.json": {
+      "source": "ai",
+      "tests": {
+        "total": 47,
+        "passed": 47,
+        "failed": 0,
+        "failing": []
+      },
+      "findings": [],
+      "verdict": "aceptar",
+      "exit_code": 0,
+      "reason": ""
+    }
+  }
+}

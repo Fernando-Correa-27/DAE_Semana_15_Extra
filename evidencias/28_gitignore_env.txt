@@ -1,0 +1,2 @@
+.gitignore:5:.env	.env
+EXIT_CODE=0

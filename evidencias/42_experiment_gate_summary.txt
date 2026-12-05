@@ -1,0 +1,4 @@
+gate --source team --json (main, antes del cambio)
+verdict=aceptar exit_code=0 failed=0 findings=0
+gate --source team --json (rama experiment/rejected-diff, con ?all=1)
+verdict=aceptar exit_code=0 failed=0 findings=0
