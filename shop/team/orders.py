@@ -63,4 +63,8 @@ class OrderDetailView(APIView):
     permission_classes = [permissions.IsAuthenticated]
 
     def get(self, request, pk):
-        raise NotImplementedError("TODO 3: el pedido solo lo ve su dueño")
+        """Return an order only when it belongs to the authenticated user; otherwise 404."""
+        order = get_object_or_404(
+            Order.objects.filter(owner=request.user).prefetch_related("items"), pk=pk
+        )
+        return Response(order_dict(order))
